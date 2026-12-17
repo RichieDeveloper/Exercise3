@@ -6,7 +6,7 @@
 *The player has a limited number of guesses and receives feedback on their guesses in the form of "Cats" and "Cougars".
 *A "Cat" indicates a correct letter in the correct position, while a "Cougar" indicates a correct letter in the wrong position. 
 *The game continues until the player either guesses the hidden word correctly or runs out of guesses.
-* @date 2026-12-18
+* @date 2026-12-16
 *
 */
 
